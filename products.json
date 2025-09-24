@@ -1,0 +1,1602 @@
+[
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 1",
+        "imgUrl": "https://picsum.photos/seed/0/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 11739.1,
+        "rating": 3.8,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 2",
+        "imgUrl": "https://picsum.photos/seed/1/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 14540.2,
+        "rating": 1.5,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Ar Condicionado Split LG Dual Inverter 9000 BTUs 3",
+        "imgUrl": "https://picsum.photos/seed/2/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 10321.55,
+        "rating": 4.0,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 4",
+        "imgUrl": "https://picsum.photos/seed/3/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 13259.94,
+        "rating": 4.9,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 5",
+        "imgUrl": "https://picsum.photos/seed/4/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 12880.54,
+        "rating": 2.9,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 6",
+        "imgUrl": "https://picsum.photos/seed/5/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 10306.03,
+        "rating": 1.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 7",
+        "imgUrl": "https://picsum.photos/seed/6/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 2341.86,
+        "rating": 4.5,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 8",
+        "imgUrl": "https://picsum.photos/seed/7/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 2673.8,
+        "rating": 4.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 9",
+        "imgUrl": "https://picsum.photos/seed/8/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 509.63,
+        "rating": 1.9,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 10",
+        "imgUrl": "https://picsum.photos/seed/9/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 8926.21,
+        "rating": 2.1,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 11",
+        "imgUrl": "https://picsum.photos/seed/10/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 5311.08,
+        "rating": 3.6,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 12",
+        "imgUrl": "https://picsum.photos/seed/11/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 13656.93,
+        "rating": 1.4,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 13",
+        "imgUrl": "https://picsum.photos/seed/12/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 1950.37,
+        "rating": 3.3,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 14",
+        "imgUrl": "https://picsum.photos/seed/13/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 12612.18,
+        "rating": 4.3,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 15",
+        "imgUrl": "https://picsum.photos/seed/14/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 11098.52,
+        "rating": 4.2,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 16",
+        "imgUrl": "https://picsum.photos/seed/15/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 14740.34,
+        "rating": 2.2,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 17",
+        "imgUrl": "https://picsum.photos/seed/16/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 6381.18,
+        "rating": 2.9,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 18",
+        "imgUrl": "https://picsum.photos/seed/17/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 11399.68,
+        "rating": 2.6,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 19",
+        "imgUrl": "https://picsum.photos/seed/18/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 5698.9,
+        "rating": 2.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 20",
+        "imgUrl": "https://picsum.photos/seed/19/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 12340.3,
+        "rating": 4.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 21",
+        "imgUrl": "https://picsum.photos/seed/20/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 878.78,
+        "rating": 1.9,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 22",
+        "imgUrl": "https://picsum.photos/seed/21/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8510.37,
+        "rating": 3.3,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 23",
+        "imgUrl": "https://picsum.photos/seed/22/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 4251.8,
+        "rating": 4.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 24",
+        "imgUrl": "https://picsum.photos/seed/23/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 6356.86,
+        "rating": 2.4,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 25",
+        "imgUrl": "https://picsum.photos/seed/24/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 14318.75,
+        "rating": 4.2,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 26",
+        "imgUrl": "https://picsum.photos/seed/25/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 11927.94,
+        "rating": 4.6,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 27",
+        "imgUrl": "https://picsum.photos/seed/26/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 8791.25,
+        "rating": 4.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 28",
+        "imgUrl": "https://picsum.photos/seed/27/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 3084.17,
+        "rating": 1.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 29",
+        "imgUrl": "https://picsum.photos/seed/28/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 13020.77,
+        "rating": 5.0,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 30",
+        "imgUrl": "https://picsum.photos/seed/29/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 5320.14,
+        "rating": 2.3,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 31",
+        "imgUrl": "https://picsum.photos/seed/30/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 5722.57,
+        "rating": 4.3,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 32",
+        "imgUrl": "https://picsum.photos/seed/31/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 8166.89,
+        "rating": 4.9,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 33",
+        "imgUrl": "https://picsum.photos/seed/32/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 5086.78,
+        "rating": 4.4,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 34",
+        "imgUrl": "https://picsum.photos/seed/33/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 11424.09,
+        "rating": 3.0,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 35",
+        "imgUrl": "https://picsum.photos/seed/34/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 14328.65,
+        "rating": 2.7,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 36",
+        "imgUrl": "https://picsum.photos/seed/35/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 13799.6,
+        "rating": 4.7,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 37",
+        "imgUrl": "https://picsum.photos/seed/36/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 709.88,
+        "rating": 1.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 38",
+        "imgUrl": "https://picsum.photos/seed/37/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 1147.33,
+        "rating": 3.0,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 39",
+        "imgUrl": "https://picsum.photos/seed/38/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 4323.65,
+        "rating": 1.2,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 40",
+        "imgUrl": "https://picsum.photos/seed/39/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 11285.86,
+        "rating": 4.9,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 41",
+        "imgUrl": "https://picsum.photos/seed/40/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 6651.19,
+        "rating": 4.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 42",
+        "imgUrl": "https://picsum.photos/seed/41/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 14476.55,
+        "rating": 1.4,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 43",
+        "imgUrl": "https://picsum.photos/seed/42/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 2618.54,
+        "rating": 2.9,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 44",
+        "imgUrl": "https://picsum.photos/seed/43/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 3097.19,
+        "rating": 4.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Console PlayStation 5 45",
+        "imgUrl": "https://picsum.photos/seed/44/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 9187.12,
+        "rating": 3.0,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 46",
+        "imgUrl": "https://picsum.photos/seed/45/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 14522.66,
+        "rating": 4.0,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 47",
+        "imgUrl": "https://picsum.photos/seed/46/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 10597.15,
+        "rating": 4.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Console PlayStation 5 48",
+        "imgUrl": "https://picsum.photos/seed/47/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8669.76,
+        "rating": 3.1,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 49",
+        "imgUrl": "https://picsum.photos/seed/48/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 7560.02,
+        "rating": 2.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 50",
+        "imgUrl": "https://picsum.photos/seed/49/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 2521.63,
+        "rating": 3.2,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 51",
+        "imgUrl": "https://picsum.photos/seed/50/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 13019.31,
+        "rating": 4.7,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 52",
+        "imgUrl": "https://picsum.photos/seed/51/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 5324.6,
+        "rating": 2.8,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 53",
+        "imgUrl": "https://picsum.photos/seed/52/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 5681.59,
+        "rating": 1.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 54",
+        "imgUrl": "https://picsum.photos/seed/53/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 3165.37,
+        "rating": 4.2,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 55",
+        "imgUrl": "https://picsum.photos/seed/54/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8149.49,
+        "rating": 2.3,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 56",
+        "imgUrl": "https://picsum.photos/seed/55/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 10729.45,
+        "rating": 1.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 57",
+        "imgUrl": "https://picsum.photos/seed/56/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 5470.28,
+        "rating": 1.3,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 58",
+        "imgUrl": "https://picsum.photos/seed/57/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 4468.7,
+        "rating": 4.3,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 59",
+        "imgUrl": "https://picsum.photos/seed/58/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 12708.88,
+        "rating": 3.6,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Ar Condicionado Split LG Dual Inverter 9000 BTUs 60",
+        "imgUrl": "https://picsum.photos/seed/59/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 8008.78,
+        "rating": 1.1,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Ar Condicionado Split LG Dual Inverter 9000 BTUs 61",
+        "imgUrl": "https://picsum.photos/seed/60/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 6469.38,
+        "rating": 4.3,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 62",
+        "imgUrl": "https://picsum.photos/seed/61/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 4427.73,
+        "rating": 3.8,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 63",
+        "imgUrl": "https://picsum.photos/seed/62/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 470.03,
+        "rating": 4.6,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 64",
+        "imgUrl": "https://picsum.photos/seed/63/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 993.46,
+        "rating": 4.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 65",
+        "imgUrl": "https://picsum.photos/seed/64/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 4271.61,
+        "rating": 2.2,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Console PlayStation 5 66",
+        "imgUrl": "https://picsum.photos/seed/65/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 12392.37,
+        "rating": 3.5,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 67",
+        "imgUrl": "https://picsum.photos/seed/66/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 11985.7,
+        "rating": 2.7,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 68",
+        "imgUrl": "https://picsum.photos/seed/67/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 7111.01,
+        "rating": 1.6,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 69",
+        "imgUrl": "https://picsum.photos/seed/68/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 13584.61,
+        "rating": 3.7,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 70",
+        "imgUrl": "https://picsum.photos/seed/69/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 3416.11,
+        "rating": 4.0,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 71",
+        "imgUrl": "https://picsum.photos/seed/70/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 10072.01,
+        "rating": 2.2,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 72",
+        "imgUrl": "https://picsum.photos/seed/71/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8571.16,
+        "rating": 1.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 73",
+        "imgUrl": "https://picsum.photos/seed/72/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 13373.32,
+        "rating": 3.0,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 74",
+        "imgUrl": "https://picsum.photos/seed/73/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 13351.31,
+        "rating": 3.7,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 75",
+        "imgUrl": "https://picsum.photos/seed/74/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 8352.01,
+        "rating": 1.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 76",
+        "imgUrl": "https://picsum.photos/seed/75/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 9014.32,
+        "rating": 3.0,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 77",
+        "imgUrl": "https://picsum.photos/seed/76/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 5696.84,
+        "rating": 2.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 78",
+        "imgUrl": "https://picsum.photos/seed/77/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 153.9,
+        "rating": 2.5,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 79",
+        "imgUrl": "https://picsum.photos/seed/78/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8313.62,
+        "rating": 3.3,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 80",
+        "imgUrl": "https://picsum.photos/seed/79/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 12200.0,
+        "rating": 2.1,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 81",
+        "imgUrl": "https://picsum.photos/seed/80/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 9903.97,
+        "rating": 4.7,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 82",
+        "imgUrl": "https://picsum.photos/seed/81/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 11829.54,
+        "rating": 4.3,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 83",
+        "imgUrl": "https://picsum.photos/seed/82/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 2090.23,
+        "rating": 2.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 84",
+        "imgUrl": "https://picsum.photos/seed/83/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 9638.07,
+        "rating": 4.7,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 85",
+        "imgUrl": "https://picsum.photos/seed/84/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 4006.09,
+        "rating": 4.9,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 86",
+        "imgUrl": "https://picsum.photos/seed/85/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 2166.91,
+        "rating": 2.0,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 87",
+        "imgUrl": "https://picsum.photos/seed/86/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 14546.15,
+        "rating": 4.1,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 88",
+        "imgUrl": "https://picsum.photos/seed/87/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 700.82,
+        "rating": 3.7,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 89",
+        "imgUrl": "https://picsum.photos/seed/88/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 2841.75,
+        "rating": 3.4,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 90",
+        "imgUrl": "https://picsum.photos/seed/89/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 8047.67,
+        "rating": 1.3,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 91",
+        "imgUrl": "https://picsum.photos/seed/90/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 13124.89,
+        "rating": 1.8,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 92",
+        "imgUrl": "https://picsum.photos/seed/91/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 14662.74,
+        "rating": 1.7,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 93",
+        "imgUrl": "https://picsum.photos/seed/92/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 12376.85,
+        "rating": 1.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 94",
+        "imgUrl": "https://picsum.photos/seed/93/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8723.78,
+        "rating": 3.7,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 95",
+        "imgUrl": "https://picsum.photos/seed/94/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 11578.64,
+        "rating": 3.0,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 96",
+        "imgUrl": "https://picsum.photos/seed/95/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8962.28,
+        "rating": 1.2,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 97",
+        "imgUrl": "https://picsum.photos/seed/96/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 5623.14,
+        "rating": 1.1,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 98",
+        "imgUrl": "https://picsum.photos/seed/97/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 3514.34,
+        "rating": 1.4,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 99",
+        "imgUrl": "https://picsum.photos/seed/98/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 6254.2,
+        "rating": 3.6,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 100",
+        "imgUrl": "https://picsum.photos/seed/99/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 2883.35,
+        "rating": 1.2,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Console PlayStation 5 101",
+        "imgUrl": "https://picsum.photos/seed/100/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 1236.82,
+        "rating": 2.7,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 102",
+        "imgUrl": "https://picsum.photos/seed/101/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 2447.69,
+        "rating": 4.3,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 103",
+        "imgUrl": "https://picsum.photos/seed/102/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 3307.23,
+        "rating": 1.8,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 104",
+        "imgUrl": "https://picsum.photos/seed/103/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 4502.33,
+        "rating": 1.2,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 105",
+        "imgUrl": "https://picsum.photos/seed/104/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 3963.51,
+        "rating": 2.6,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 106",
+        "imgUrl": "https://picsum.photos/seed/105/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 7885.67,
+        "rating": 2.8,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 107",
+        "imgUrl": "https://picsum.photos/seed/106/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 804.21,
+        "rating": 4.3,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 108",
+        "imgUrl": "https://picsum.photos/seed/107/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 1056.99,
+        "rating": 1.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 109",
+        "imgUrl": "https://picsum.photos/seed/108/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 8195.31,
+        "rating": 4.1,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 110",
+        "imgUrl": "https://picsum.photos/seed/109/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 2067.05,
+        "rating": 3.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 111",
+        "imgUrl": "https://picsum.photos/seed/110/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 13944.54,
+        "rating": 1.8,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 112",
+        "imgUrl": "https://picsum.photos/seed/111/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 14936.78,
+        "rating": 4.7,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 113",
+        "imgUrl": "https://picsum.photos/seed/112/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 14056.1,
+        "rating": 1.9,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 114",
+        "imgUrl": "https://picsum.photos/seed/113/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 465.4,
+        "rating": 1.3,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 115",
+        "imgUrl": "https://picsum.photos/seed/114/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 1043.26,
+        "rating": 4.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Console PlayStation 5 116",
+        "imgUrl": "https://picsum.photos/seed/115/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 11314.63,
+        "rating": 4.5,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 117",
+        "imgUrl": "https://picsum.photos/seed/116/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 1830.99,
+        "rating": 3.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 118",
+        "imgUrl": "https://picsum.photos/seed/117/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 7666.44,
+        "rating": 2.8,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 119",
+        "imgUrl": "https://picsum.photos/seed/118/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 13407.6,
+        "rating": 1.8,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 120",
+        "imgUrl": "https://picsum.photos/seed/119/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 2981.84,
+        "rating": 4.4,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 121",
+        "imgUrl": "https://picsum.photos/seed/120/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 6744.01,
+        "rating": 1.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 122",
+        "imgUrl": "https://picsum.photos/seed/121/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 14012.53,
+        "rating": 4.0,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 123",
+        "imgUrl": "https://picsum.photos/seed/122/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 10859.29,
+        "rating": 3.9,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 124",
+        "imgUrl": "https://picsum.photos/seed/123/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 918.82,
+        "rating": 4.2,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 125",
+        "imgUrl": "https://picsum.photos/seed/124/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 7911.71,
+        "rating": 4.8,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 126",
+        "imgUrl": "https://picsum.photos/seed/125/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 7322.42,
+        "rating": 1.3,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 127",
+        "imgUrl": "https://picsum.photos/seed/126/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 4987.39,
+        "rating": 4.3,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 128",
+        "imgUrl": "https://picsum.photos/seed/127/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 7395.24,
+        "rating": 3.8,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 129",
+        "imgUrl": "https://picsum.photos/seed/128/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8916.65,
+        "rating": 2.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 130",
+        "imgUrl": "https://picsum.photos/seed/129/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 5046.68,
+        "rating": 1.6,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Headset HyperX Cloud II 131",
+        "imgUrl": "https://picsum.photos/seed/130/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 4226.66,
+        "rating": 1.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 132",
+        "imgUrl": "https://picsum.photos/seed/131/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 1671.01,
+        "rating": 3.2,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 133",
+        "imgUrl": "https://picsum.photos/seed/132/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 943.44,
+        "rating": 2.6,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 134",
+        "imgUrl": "https://picsum.photos/seed/133/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 11991.75,
+        "rating": 2.5,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 135",
+        "imgUrl": "https://picsum.photos/seed/134/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 6778.95,
+        "rating": 1.6,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 136",
+        "imgUrl": "https://picsum.photos/seed/135/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 5969.36,
+        "rating": 3.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 137",
+        "imgUrl": "https://picsum.photos/seed/136/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 3994.61,
+        "rating": 3.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 138",
+        "imgUrl": "https://picsum.photos/seed/137/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 6934.75,
+        "rating": 4.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Console PlayStation 5 139",
+        "imgUrl": "https://picsum.photos/seed/138/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 3126.29,
+        "rating": 4.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 140",
+        "imgUrl": "https://picsum.photos/seed/139/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 12929.44,
+        "rating": 3.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 141",
+        "imgUrl": "https://picsum.photos/seed/140/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 1871.64,
+        "rating": 4.9,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 142",
+        "imgUrl": "https://picsum.photos/seed/141/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 4883.05,
+        "rating": 2.1,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 143",
+        "imgUrl": "https://picsum.photos/seed/142/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 13732.58,
+        "rating": 4.0,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 144",
+        "imgUrl": "https://picsum.photos/seed/143/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 13599.57,
+        "rating": 1.0,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 145",
+        "imgUrl": "https://picsum.photos/seed/144/300/300",
+        "description": "Ideal para uso doméstico e profissional.",
+        "price": 13102.35,
+        "rating": 4.5,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 146",
+        "imgUrl": "https://picsum.photos/seed/145/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 6950.58,
+        "rating": 3.4,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 147",
+        "imgUrl": "https://picsum.photos/seed/146/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 9589.97,
+        "rating": 3.1,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 148",
+        "imgUrl": "https://picsum.photos/seed/147/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 4586.17,
+        "rating": 1.4,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 149",
+        "imgUrl": "https://picsum.photos/seed/148/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 8111.22,
+        "rating": 4.9,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 150",
+        "imgUrl": "https://picsum.photos/seed/149/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 13279.6,
+        "rating": 1.9,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Console PlayStation 5 151",
+        "imgUrl": "https://picsum.photos/seed/150/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 5489.99,
+        "rating": 2.1,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 152",
+        "imgUrl": "https://picsum.photos/seed/151/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 11782.85,
+        "rating": 4.6,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "iPhone 14 Pro Max 153",
+        "imgUrl": "https://picsum.photos/seed/152/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 5825.2,
+        "rating": 3.5,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 154",
+        "imgUrl": "https://picsum.photos/seed/153/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 1162.44,
+        "rating": 4.2,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 155",
+        "imgUrl": "https://picsum.photos/seed/154/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 10350.68,
+        "rating": 2.2,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 156",
+        "imgUrl": "https://picsum.photos/seed/155/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 13923.35,
+        "rating": 2.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 157",
+        "imgUrl": "https://picsum.photos/seed/156/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 4231.45,
+        "rating": 4.5,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 158",
+        "imgUrl": "https://picsum.photos/seed/157/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 14997.9,
+        "rating": 3.7,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 159",
+        "imgUrl": "https://picsum.photos/seed/158/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 7220.76,
+        "rating": 2.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 160",
+        "imgUrl": "https://picsum.photos/seed/159/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 3749.31,
+        "rating": 2.2,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 161",
+        "imgUrl": "https://picsum.photos/seed/160/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 10771.86,
+        "rating": 2.7,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 162",
+        "imgUrl": "https://picsum.photos/seed/161/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 3401.77,
+        "rating": 4.2,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 163",
+        "imgUrl": "https://picsum.photos/seed/162/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 454.24,
+        "rating": 4.8,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 164",
+        "imgUrl": "https://picsum.photos/seed/163/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 6251.29,
+        "rating": 2.5,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 165",
+        "imgUrl": "https://picsum.photos/seed/164/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8193.56,
+        "rating": 2.3,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 166",
+        "imgUrl": "https://picsum.photos/seed/165/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 4914.73,
+        "rating": 3.2,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 167",
+        "imgUrl": "https://picsum.photos/seed/166/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 5547.64,
+        "rating": 3.5,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 168",
+        "imgUrl": "https://picsum.photos/seed/167/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 2123.41,
+        "rating": 4.1,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 169",
+        "imgUrl": "https://picsum.photos/seed/168/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 14467.64,
+        "rating": 3.3,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 170",
+        "imgUrl": "https://picsum.photos/seed/169/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 4412.44,
+        "rating": 4.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Notebook Dell Inspiron 15 171",
+        "imgUrl": "https://picsum.photos/seed/170/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 2714.31,
+        "rating": 3.5,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 172",
+        "imgUrl": "https://picsum.photos/seed/171/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 12046.22,
+        "rating": 1.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 173",
+        "imgUrl": "https://picsum.photos/seed/172/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 10055.59,
+        "rating": 3.4,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Teclado Mecânico Redragon Kumara 174",
+        "imgUrl": "https://picsum.photos/seed/173/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 9115.51,
+        "rating": 3.9,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Relógio Smartwatch Amazfit Bip 3 175",
+        "imgUrl": "https://picsum.photos/seed/174/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8698.97,
+        "rating": 3.6,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 176",
+        "imgUrl": "https://picsum.photos/seed/175/300/300",
+        "description": "Design moderno e desempenho confiável.",
+        "price": 6872.19,
+        "rating": 1.2,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Máquina de Lavar Electrolux 12kg 177",
+        "imgUrl": "https://picsum.photos/seed/176/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 13702.03,
+        "rating": 1.3,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Monitor Gamer AOC 27'' 165Hz 178",
+        "imgUrl": "https://picsum.photos/seed/177/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 5497.65,
+        "rating": 3.9,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Fone Bluetooth JBL Tune 510BT 179",
+        "imgUrl": "https://picsum.photos/seed/178/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 6035.68,
+        "rating": 2.3,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 180",
+        "imgUrl": "https://picsum.photos/seed/179/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 10854.4,
+        "rating": 3.0,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 181",
+        "imgUrl": "https://picsum.photos/seed/180/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 2003.22,
+        "rating": 1.8,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 182",
+        "imgUrl": "https://picsum.photos/seed/181/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 14651.71,
+        "rating": 4.7,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 183",
+        "imgUrl": "https://picsum.photos/seed/182/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 4970.63,
+        "rating": 3.8,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 184",
+        "imgUrl": "https://picsum.photos/seed/183/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 9081.9,
+        "rating": 1.7,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 185",
+        "imgUrl": "https://picsum.photos/seed/184/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 12125.48,
+        "rating": 1.1,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 186",
+        "imgUrl": "https://picsum.photos/seed/185/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8304.68,
+        "rating": 2.6,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 187",
+        "imgUrl": "https://picsum.photos/seed/186/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 12990.12,
+        "rating": 4.4,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Ar Condicionado Split LG Dual Inverter 9000 BTUs 188",
+        "imgUrl": "https://picsum.photos/seed/187/300/300",
+        "description": "Perfeito para quem busca praticidade e estilo.",
+        "price": 10094.55,
+        "rating": 2.6,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Projetor Epson PowerLite S41+ 189",
+        "imgUrl": "https://picsum.photos/seed/188/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 7790.62,
+        "rating": 3.5,
+        "specifications": "Potência: 1500W; Pressão: 19 bar; Reservatório: 1L"
+    },
+    {
+        "productName": "Smart TV LG 55'' 4K 190",
+        "imgUrl": "https://picsum.photos/seed/189/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 3000.38,
+        "rating": 4.9,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Smartphone Samsung Galaxy S23 191",
+        "imgUrl": "https://picsum.photos/seed/190/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 805.17,
+        "rating": 1.0,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Cafeteira Nespresso Essenza 192",
+        "imgUrl": "https://picsum.photos/seed/191/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 13812.04,
+        "rating": 4.0,
+        "specifications": "Material: Plástico ABS; Peso: 1,2kg; Origem: Importado"
+    },
+    {
+        "productName": "Mouse Gamer Logitech G502 193",
+        "imgUrl": "https://picsum.photos/seed/192/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 158.23,
+        "rating": 5.0,
+        "specifications": "Bateria: 5000mAh; Processador: Octa-core; RAM: 8GB"
+    },
+    {
+        "productName": "Geladeira Brastemp Frost Free 400L 194",
+        "imgUrl": "https://picsum.photos/seed/193/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 1000.79,
+        "rating": 1.8,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 195",
+        "imgUrl": "https://picsum.photos/seed/194/300/300",
+        "description": "Alto desempenho e longa durabilidade.",
+        "price": 11935.39,
+        "rating": 1.9,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Câmera Canon EOS Rebel T7 196",
+        "imgUrl": "https://picsum.photos/seed/195/300/300",
+        "description": "Tecnologia avançada com eficiência energética.",
+        "price": 4776.03,
+        "rating": 4.5,
+        "specifications": "Dimensões: 15x7x0.8cm; Conectividade: Wi-Fi e Bluetooth"
+    },
+    {
+        "productName": "Console PlayStation 5 197",
+        "imgUrl": "https://picsum.photos/seed/196/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 10623.15,
+        "rating": 1.7,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Caixa de Som Alexa Echo Dot 5ª Geração 198",
+        "imgUrl": "https://picsum.photos/seed/197/300/300",
+        "description": "Produto de alta qualidade com ótimo custo-benefício.",
+        "price": 8529.87,
+        "rating": 4.9,
+        "specifications": "Cor: Preto; Garantia: 12 meses; Voltagem: Bivolt"
+    },
+    {
+        "productName": "Tablet Xiaomi Pad 6 199",
+        "imgUrl": "https://picsum.photos/seed/198/300/300",
+        "description": "Compatível com os principais dispositivos do mercado.",
+        "price": 6406.99,
+        "rating": 3.1,
+        "specifications": "Resolução: 4K UHD; Taxa de atualização: 120Hz; HDR10+"
+    },
+    {
+        "productName": "Impressora Multifuncional HP DeskJet Ink Advantage 2776 200",
+        "imgUrl": "https://picsum.photos/seed/199/300/300",
+        "description": "Compacto, leve e fácil de transportar.",
+        "price": 3406.76,
+        "rating": 1.1,
+        "specifications": "Capacidade: 400L; Consumo energético: A+; Frost Free"
+    }
+]
